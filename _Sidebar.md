@@ -2,12 +2,29 @@
 
 **[Home](Home)**
 
-## Getting Started
-- [Installation](Getting-Started#installation)
-- [Quick Start](Getting-Started#quick-start)
-- [Setup Wizard](Getting-Started#setup-wizard)
+## User Guides
+- [Getting Started](Getting-Started)
+- [CCASP Wizard](CCASP-Wizard)
+- [Creating New Projects](Creating-New-Projects)
+- [Vision & Epic System](Vision-Epic-System)
+- [PM Tools Integration](PM-Tools-Integration)
 
-## Core Concepts
+## Workflow Guides
+- [CI/CD Pipelines](CICD-Pipelines)
+- [PR Merge Workflow](PR-Merge-Workflow)
+- [Full-Stack Deployment](Full-Stack-Deployment)
+- [Ralph Loop Testing](Ralph-Loop-Testing)
+- [Phased Development](Phased-Development)
+- [Golden Master Testing](Golden-Master-Testing)
+- [Refactoring Workflow](Refactoring-Workflow)
+
+## Developer Guides
+- [Forking & Development](Forking-Development)
+- [Development Mode](Development-Mode)
+- [Contributing](Contributing)
+- [npm Updates & Backup](npm-Updates-Backup)
+
+## Technical Reference
 - [Agents](Agents)
   - [L1 Orchestrators](Agents#l1-orchestrators)
   - [L2 Specialists](Agents#l2-specialists)
@@ -18,24 +35,13 @@
   - [UserPromptSubmit](Hooks#userpromptsubmit-hooks)
 - [Skills](Skills)
 - [Templates](Templates)
-
-## Features
-- [GitHub Integration](Features#github-integration)
-- [Phased Development](Features#phased-development)
-- [Token Management](Features#token-management)
-- [Deployment Automation](Features#deployment-automation)
-- [Tunnel Services](Features#tunnel-services)
-- [Happy Mode](Features#happy-mode)
-
-## Guides
-- [CLAUDE.md Best Practices](CLAUDE-MD-Guide)
-- [Phased Development](Phased-Development)
+- [Features](Features)
 - [MCP Servers](MCP-Servers)
-
-## Reference
+- [CLAUDE.md Guide](CLAUDE-MD-Guide)
 - [Troubleshooting](Troubleshooting)
-- [Commands Reference](Getting-Started#commands-reference)
 
 ---
+
+[Full Documentation](https://github.com/evan043/claude-cli-advanced-starter-pack/blob/master/docs/WIKI.md)
 
 [Report an Issue](https://github.com/evan043/claude-cli-advanced-starter-pack/issues)
