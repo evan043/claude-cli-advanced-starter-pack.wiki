@@ -17,6 +17,7 @@
 - [Full-Stack Deployment](Full-Stack-Deployment)
 - [Ralph Loop Testing](Ralph-Loop-Testing)
 - [Phased Development](Phased-Development)
+- [Smart Todo List](Smart-Todo-List)
 - [Golden Master Testing](Golden-Master-Testing)
 - [Refactoring Workflow](Refactoring-Workflow)
 
