@@ -9,6 +9,7 @@
 - [Vision & Epic System](Vision-Epic-System)
 - [PM Tools Integration](PM-Tools-Integration)
 - [Neovim Plugin](Neovim-Plugin)
+- [Neovim UI Testing](Neovim-UI-Testing)
 - [Site Intelligence](Site-Intelligence)
 
 ## Workflow Guides

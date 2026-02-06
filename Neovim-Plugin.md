@@ -117,6 +117,42 @@ nvim-ccasp/lua/ccasp/
 }
 ```
 
+## Appshell Layout (v1.5.0+)
+
+A VS Code / Discord-inspired appshell layout with zone-based UI:
+
+```
+┌──────────────────────────────────────────────┐
+│                   Header                      │
+├───┬────────────────────────────┬──────────────┤
+│ R │                            │              │
+│ A │                            │   Right      │
+│ I │       Content Zone         │   Panel      │
+│ L │                            │  (optional)  │
+│   │                            │              │
+├───┴────────────────────────────┴──────────────┤
+│                   Footer                      │
+└──────────────────────────────────────────────┘
+```
+
+**Components:** Icon Rail (3-col), Header (tabline), Footer (status), Flyout (35-col sidebar), Content Zone, Right Panel (optional)
+
+**Keybindings:** `Ctrl+B` (rail), `Ctrl+Shift+B` (flyout), `Ctrl+Shift+P` (right panel), `Alt+1-5` (sections)
+
+**Commands:** `:CcaspAppshell`, `:CcaspToggleRail`, `:CcaspToggleFlyout`, `:CcaspToggleRightPanel`
+
+## UI Testing Framework
+
+Deterministic headless testing with plenary.nvim. See **[Neovim UI Testing](Neovim-UI-Testing)** for full details.
+
+```powershell
+./scripts/nvim-test.ps1      # Full suite
+./scripts/nvim-smoke.ps1     # Quick smoke
+./scripts/nvim-snapshot.ps1  # Layout snapshot
+```
+
+Claude commands: `/ui-test`, `/ui-smoke`, `/ui-snapshot`, `/ui-bug`, `/ui-fix`, `/repo-guard`
+
 ## Auto-Installation
 
 On first run, `ccasp neovim` automatically installs Neovim using:
