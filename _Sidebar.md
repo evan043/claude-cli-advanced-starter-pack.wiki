@@ -8,6 +8,8 @@
 - [Creating New Projects](Creating-New-Projects)
 - [Vision & Epic System](Vision-Epic-System)
 - [PM Tools Integration](PM-Tools-Integration)
+- [Neovim Plugin](Neovim-Plugin)
+- [Site Intelligence](Site-Intelligence)
 
 ## Workflow Guides
 - [CI/CD Pipelines](CICD-Pipelines)

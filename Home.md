@@ -1,6 +1,6 @@
 # Claude CLI Advanced Starter Pack - Documentation
 
-**Version 2.2.3** | Welcome to the CCASP documentation wiki. This toolkit supercharges your Claude Code CLI experience with agents, hooks, skills, and more.
+**Version 2.5.0** | Welcome to the CCASP documentation wiki. This toolkit supercharges your Claude Code CLI experience with agents, hooks, skills, and more.
 
 ## Quick Navigation
 
@@ -12,6 +12,8 @@
 | [Creating New Projects](Creating-New-Projects) | Initialize CCASP in any project |
 | [Vision & Epic System](Vision-Epic-System) | GitHub Epics and VDB |
 | [PM Tools Integration](PM-Tools-Integration) | Linear, ClickUp, Jira |
+| [Neovim Plugin (nvim-ccasp)](Neovim-Plugin) | Multi-session Claude CLI in Neovim |
+| [Website Intelligence (Site-Intel)](Site-Intelligence) | 5-layer site analysis MCP server |
 
 ### Workflow Guides
 | Page | Description |
@@ -44,35 +46,68 @@
 | [CLAUDE.md Guide](CLAUDE-MD-Guide) | Best practices for CLAUDE.md |
 | [Troubleshooting](Troubleshooting) | Common issues and solutions |
 
+## What's New in v2.5.0
+
+### Neovim Plugin Refactoring (7-Phase)
+Complete modular rewrite of the nvim-ccasp Neovim plugin:
+- **39 Lua files** analyzed, **16 refactored**, **10 new modules** created
+- **sidebar.lua**: 1,718 -> 831 lines (-52%), decomposed into renderers, keybindings, helpers
+- **browser_tabs.lua**: 1,436 -> 1,267 lines with unified picker_popup factory
+- **5 panel modules** share new `panels/helpers.lua` (15 reusable functions)
+- **7 infrastructure modules** cleaned up with helper extraction
+- Final health score: **87/100** with 0 broken requires
+
+### Website Intelligence System (Site-Intel)
+5-layer MCP server for comprehensive site analysis:
+- **Discovery**: Crawl pages, parse routes, Lighthouse audits, accessibility checks
+- **Summarizer**: AI-powered page content analysis
+- **Graph**: Site structure and link map builder
+- **Memory**: ChromaDB-backed persistent knowledge store
+- **Judgment**: Recommendation engine with scoring
+- Web dashboard and CLI commands included
+
+### Anthropic MCP Registry API
+Official MCP server discovery integrated:
+- Browse 50+ verified MCP servers from Anthropic's registry
+- Auto-recommend servers matching your tech stack
+- One-command install with API key hooks
+- New adapters: PostgreSQL, Sentry, Serena
+
+### JS Module Decomposition (Epic 3)
+Codebase cleanup across 3 phases:
+- 20 files decomposed into 74 focused submodules
+- New shared utilities: `json-io.js`, `constants.js`, `index.js`
+- 15+ new test files for expanded coverage
+
 ## Architecture Overview
 
 ```
-┌─────────────────────────────────────────────────────────────┐
-│                CLAUDE CLI ADVANCED STARTER PACK              │
-│                                                              │
-│  PHASE 1: TERMINAL (No AI) ─────────────────────────────    │
-│                                                              │
-│  npm install → postinstall message → ccasp wizard            │
-│                                                              │
-│  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐          │
-│  │ Tech Stack  │  │  Template   │  │   Feature   │          │
-│  │  Detection  │→ │   Engine    │→ │  Selection  │          │
-│  │ (file-based)│  │(no AI)      │  │(interactive)│          │
-│  └─────────────┘  └─────────────┘  └─────────────┘          │
-│                          ↓                                   │
-│  ┌─────────────────────────────────────────────────┐        │
-│  │              YOUR PROJECT (.claude/)             │        │
-│  │  commands/ │ agents/ │ skills/ │ hooks/ │ docs/ │        │
-│  └─────────────────────────────────────────────────┘        │
-│                                                              │
-│  PHASE 2: CLAUDE CODE CLI (AI-Powered) ─────────────────    │
-│                                                              │
-│  ┌─────────────────────────────────────────────────┐        │
-│  │           CLAUDE CODE CLI (restart required)     │        │
-│  │  /menu │ /ccasp-setup │ /github-update │ ...    │        │
-│  │         ↑ These are AI-powered slash commands    │        │
-│  └─────────────────────────────────────────────────┘        │
-└─────────────────────────────────────────────────────────────┘
++-------------------------------------------------------------+
+|                CLAUDE CLI ADVANCED STARTER PACK              |
+|                                                              |
+|  PHASE 1: TERMINAL (No AI) -----------------------------    |
+|                                                              |
+|  npm install -> postinstall message -> ccasp wizard          |
+|                                                              |
+|  +--------------+  +--------------+  +--------------+        |
+|  | Tech Stack   |  |  Template    |  |  Feature     |        |
+|  | Detection    |->|  Engine      |->|  Selection   |        |
+|  | (file-based) |  | (no AI)      |  | (interactive)|        |
+|  +--------------+  +--------------+  +--------------+        |
+|                          |                                   |
+|  +---------------------------------------------------+      |
+|  |              YOUR PROJECT (.claude/)               |      |
+|  |  commands/ | agents/ | skills/ | hooks/ | docs/   |      |
+|  +---------------------------------------------------+      |
+|                                                              |
+|  PHASE 2: CLAUDE CODE CLI (AI-Powered) -----------------    |
+|                                                              |
+|  +---------------------------------------------------+      |
+|  |           CLAUDE CODE CLI (restart required)       |      |
+|  |  /menu | /ccasp-setup | /github-update | ...      |      |
+|  |         ^ These are AI-powered slash commands      |      |
+|  +---------------------------------------------------+      |
++-------------------------------------------------------------+
 ```
 
 ## Two Types of Commands
