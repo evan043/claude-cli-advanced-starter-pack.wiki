@@ -11,6 +11,7 @@
 - [Neovim Plugin](Neovim-Plugin)
 - [Neovim UI Testing](Neovim-UI-Testing)
 - [Site Intelligence](Site-Intelligence)
+- [Competitor Research & Build Mode](Competitor-Research-Build-Mode)
 
 ## Workflow Guides
 - [CI/CD Pipelines](CICD-Pipelines)

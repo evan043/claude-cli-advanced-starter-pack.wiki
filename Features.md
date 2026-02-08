@@ -12,6 +12,7 @@ CCASP provides optional features that extend Claude Code CLI capabilities. Each 
 | **Deployment Automation** | Full-stack deploy | `/deploy-full` | Yes |
 | **Tunnel Services** | Expose local server | `/tunnel-start`, `/tunnel-stop` | Yes |
 | **Happy Mode** | Mobile app integration | `/happy-start` | Yes |
+| **Competitor Research** | Competitive intelligence & build tier | `/research-competitor`, `/competitor-research-build-mode` | No |
 
 ## Feature Presets
 
@@ -413,6 +414,63 @@ Start Happy mode:
 - **Remote Control**: Start/stop/restart sessions from phone
 - **Status Updates**: Real-time progress notifications
 - **Mobile UI**: Optimized output format for small screens
+
+---
+
+## Competitor Research & Build Mode
+
+Run competitive intelligence analysis during project setup and choose a build tier.
+
+### What It Does
+
+- Runs 6-phase competitor research (discovery, features, pricing, tech, sentiment, gaps)
+- Validates compliance on discovered competitors
+- Lets you choose B2C MVP or Enterprise B2B build tier
+- Auto-configures feature toggles based on tier
+- Sets tier-specific roadmap phase ordering
+
+### Commands
+
+#### `/competitor-research-build-mode`
+
+View status and manage the feature:
+```
+/competitor-research-build-mode
+```
+
+#### `/research-competitor`
+
+Run 6-phase competitive intelligence standalone:
+```
+/research-competitor
+```
+
+### Build Tiers
+
+| Aspect | B2C MVP | Enterprise B2B |
+|--------|---------|----------------|
+| Target | Individual users | Organizations |
+| Time to MVP | ~6 weeks | ~10 weeks |
+| Revenue | Freemium | Sales-led |
+| Multi-tenancy | Stubbed | Enabled |
+| RBAC | Stubbed | Full roles |
+| Billing | 3 tiers | 4+ tiers |
+
+### Configuration
+
+Toggle in nvim-ccasp Project Configuration panel under **MARKET RESEARCH** > **Competitor Research → Build Mode**.
+
+Or edit `~/.ccasp/project-config.json`:
+
+```json
+{
+  "features": {
+    "competitor_research": true
+  }
+}
+```
+
+See [Competitor Research & Build Mode](Competitor-Research-Build-Mode) for full documentation.
 
 ---
 

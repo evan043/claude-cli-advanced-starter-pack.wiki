@@ -1,6 +1,6 @@
 # Claude CLI Advanced Starter Pack - Documentation
 
-**Version 2.5.0** | Welcome to the CCASP documentation wiki. This toolkit supercharges your Claude Code CLI experience with agents, hooks, skills, and more.
+**Version 2.11.1** | Welcome to the CCASP documentation wiki. This toolkit supercharges your Claude Code CLI experience with agents, hooks, skills, and more.
 
 ## Quick Navigation
 
@@ -14,6 +14,7 @@
 | [PM Tools Integration](PM-Tools-Integration) | Linear, ClickUp, Jira |
 | [Neovim Plugin (nvim-ccasp)](Neovim-Plugin) | Multi-session Claude CLI in Neovim |
 | [Website Intelligence (Site-Intel)](Site-Intelligence) | 5-layer site analysis MCP server |
+| [Competitor Research & Build Mode](Competitor-Research-Build-Mode) | B2C MVP vs Enterprise B2B tier selection |
 
 ### Workflow Guides
 | Page | Description |
@@ -45,6 +46,19 @@
 | [MCP Servers](MCP-Servers) | Model Context Protocol integration |
 | [CLAUDE.md Guide](CLAUDE-MD-Guide) | Best practices for CLAUDE.md |
 | [Troubleshooting](Troubleshooting) | Common issues and solutions |
+
+## What's New in v2.11.1
+
+### Competitor Research & MVP Build Mode
+Optional competitive intelligence during project setup:
+- **6-phase competitor research** via `/research-competitor` (discovery, features, pricing, tech, sentiment, gaps)
+- **B2C MVP vs Enterprise B2B** build tier selection with auto-configured feature toggles
+- **Compliance check** on discovered competitors for IP protection
+- **Tier-specific roadmap phases** in `/phase-dev-plan` and `/create-roadmap`
+- **Neovim panel**: New "MARKET RESEARCH" section with `competitor_research` toggle
+- See [Competitor Research & Build Mode](Competitor-Research-Build-Mode) for full documentation
+
+---
 
 ## What's New in v2.5.0
 
